@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YT Channel Ops Tool - Personal YouTube Publishing Utility</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #ef4444;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Noto Sans JP", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    main {
+      max-width: 760px;
+      margin: 48px auto;
+      padding: 0 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .header img {
+      width: 56px;
+      height: 56px;
+      border-radius: 12px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.5rem;
+    }
+    .sub {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin: 4px 0 0;
+    }
+    h2 {
+      font-size: 1.1rem;
+      margin-top: 28px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    a {
+      color: #60a5fa;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <div class="header">
+        <img src="./logo.png" alt="YT Channel Ops Tool Logo" />
+        <div>
+          <h1>YT Channel Ops Tool</h1>
+          <p class="sub">Personal YouTube Channel Publishing &amp; Scheduling Utility</p>
+        </div>
+      </div>
+
+      <p>
+        YT Channel Ops Tool は、運営者本人が所有する YouTube チャンネルの動画予約投稿・サムネイル設定・字幕アップロード・公開状況同期をローカル環境から効率的に管理するための個人専用ユーティリティです。
+      </p>
+
+      <h2>主な機能</h2>
+      <ul>
+        <li>YouTube Data API v3 を用いた動画ファイル・カスタムサムネイル・字幕ファイルの予約アップロード（<code>private</code> + <code>publishAt</code>）</li>
+        <li>所有チャンネルの公開済み・予約済み動画一覧の同期およびスケジュール管理</li>
+        <li>ローカル環境でのメタデータ検証および API クォータ使用状況の確認</li>
+      </ul>
+
+      <h2>利用対象</h2>
+      <p>
+        本アプリケーションは開発者・チャンネル運営者本人のみがローカル端末から使用するプライベート運用ツールであり、一般第三者へのサービス提供やデータ収集は行いません。
+      </p>
+
+      <footer>
+        <a href="./privacy.html">プライバシーポリシー (Privacy Policy)</a>
+        <a href="./terms.html">利用規約 (Terms of Service)</a>
+        <span>© 2026 rukataka0505</span>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
